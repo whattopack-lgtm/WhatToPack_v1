@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140">
+  <defs>
+    <linearGradient id="es-body" x1="42" y1="48" x2="104" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14B98A"/>
+      <stop offset="1" stop-color="#0E9F6E"/>
+    </linearGradient>
+  </defs>
+  <path d="M70,72 a52,52 0 1,0 104,0 a52,52 0 1,0 -104,0 z" fill="#10B98114"/>
+  <path d="M44,116 a30,5 0 1,0 60,0 a30,5 0 1,0 -60,0 z" fill="#0B122018"/>
+  <path d="M46,112 C40,110 38,104 40,100 C46,102 49,107 48,112 Z" fill="#34C77B"/>
+  <path d="M94,112 C100,110 102,104 100,100 C94,102 91,107 92,112 Z" fill="#2BB36F"/>
+  <path d="M40,46 a14,4 0 1,0 28,0 a14,4 0 1,0 -28,0 z" fill="#F4D29C"/>
+  <path d="M47,46 q7,-12 13,0 q-6,3 -13,0 Z" fill="#E9B873"/>
+  <path d="M62,48 L62,40 Q62,36 67,36 L79,36 Q84,36 84,40 L84,48" fill="none" stroke="#0B8A60" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50,48 L96,48 Q104,48 104,56 L104,104 Q104,112 96,112 L50,112 Q42,112 42,104 L42,56 Q42,48 50,48 Z" fill="url(#es-body)"/>
+  <path d="M58,48 L64,48 L64,112 L58,112 Z M82,48 L88,48 L88,112 L82,112 Z" fill="#00744F33"/>
+  <path d="M70,64 L86,64 Q88,64 88,66 L88,82 Q88,84 86,84 L70,84 Q68,84 68,82 L68,66 Q68,64 70,64 Z" fill="#FFFFFF"/>
+  <path d="M72,71 l2,2 l3,-3 M72,78 l2,2 l3,-3" fill="none" stroke="#0E9F6E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M79,70 h6 v2 h-6 z M79,77 h6 v2 h-6 z" fill="#B7E4CF"/>
+</svg>

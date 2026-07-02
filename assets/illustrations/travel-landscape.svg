@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150">
+  <defs>
+    <linearGradient id="tl-sky" x1="0" y1="0" x2="0" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#CDEBFF"/>
+      <stop offset="1" stop-color="#EAF7FF"/>
+    </linearGradient>
+    <linearGradient id="tl-suitcase" x1="150" y1="99" x2="212" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#14B98A"/>
+      <stop offset="1" stop-color="#0E9F6E"/>
+    </linearGradient>
+  </defs>
+  <path d="M0,0h360v150h-360z" fill="url(#tl-sky)"/>
+  <path d="M276,40 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0 z" fill="#FBBF2433"/>
+  <path d="M285,40 a15,15 0 1,0 30,0 a15,15 0 1,0 -30,0 z" fill="#FBC83C"/>
+  <path d="M52,44 q-9,0 -9,-7 q0,-7 9,-7 q2,-7 11,-5 q9,-3 11,6 q7,0 6,7 q-1,6 -8,6 z" fill="#FFFFFFE6"/>
+  <path d="M214,30 q-7,0 -7,-6 q0,-6 8,-5 q2,-6 10,-4 q8,-2 8,5 q5,0 4,6 z" fill="#FFFFFFCC"/>
+  <path d="M0,150 L0,108 L55,72 L110,108 L175,62 L245,108 L300,80 L360,112 L360,150 Z" fill="#AED7F2"/>
+  <path d="M0,150 L0,124 L70,90 L135,124 L210,84 L285,124 L360,104 L360,150 Z" fill="#6FC3BC"/>
+  <path d="M60,99 L70,90 L80,99 L74,96 L70,93 L66,96 Z" fill="#FFFFFF"/>
+  <path d="M200,93 L210,84 L220,93 L214,90 L210,87 L206,90 Z" fill="#FFFFFF"/>
+  <path d="M0,150 L0,127 L360,119 L360,150 Z" fill="#52B07E"/>
+  <path d="M18,131 L25,118 L32,131 Z M20,126 L25,113 L30,126 Z" fill="#2F8A57"/>
+  <path d="M40,132 L46,121 L52,132 Z" fill="#2F8A57"/>
+  <path d="M312,130 L319,117 L326,130 Z M314,125 L319,112 L324,125 Z" fill="#2F8A57"/>
+  <path d="M335,132 L341,121 L347,132 Z" fill="#2F8A57"/>
+  <path d="M70,30 l16,-6 l-3,7 l8,2 l-2,3 l-10,-1 l-5,7 l-3,-1 l2,-7 l-4,-3 z" fill="#2563EB"/>
+  <path d="M150,140 a31,5 0 1,0 62,0 a31,5 0 1,0 -62,0 z" fill="#0B12201A"/>
+  <path d="M139,97 a13,4 0 1,0 26,0 a13,4 0 1,0 -26,0 z" fill="#F4D29C"/>
+  <path d="M145,97 q7,-11 12,0 q-6,3 -12,0 Z" fill="#E9B873"/>
+  <path d="M171,99 L171,92 Q171,88 176,88 L186,88 Q191,88 191,92 L191,99" fill="none" stroke="#0B8A60" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158,99 L204,99 Q212,99 212,107 L212,130 Q212,138 204,138 L158,138 Q150,138 150,130 L150,107 Q150,99 158,99 Z" fill="url(#tl-suitcase)"/>
+  <path d="M178,99 L184,99 L184,138 L178,138 Z" fill="#FFFFFF33"/>
+  <path d="M168,112 h6 v4 h-6 z M188,112 h6 v4 h-6 z" fill="#F7F9FC"/>
+</svg>

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200">
+  <defs>
+    <linearGradient id="bh-sky" x1="0" y1="0" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9DCEF4"/>
+      <stop offset="0.5" stop-color="#D0E8F8"/>
+      <stop offset="1" stop-color="#EEF6FD"/>
+    </linearGradient>
+    <linearGradient id="bh-sea" x1="0" y1="108" x2="0" y2="152" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6CB8E4"/>
+      <stop offset="1" stop-color="#4490C8"/>
+    </linearGradient>
+    <linearGradient id="bh-hull" x1="258" y1="118" x2="308" y2="131" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A07848"/>
+      <stop offset="1" stop-color="#7A5030"/>
+    </linearGradient>
+    <linearGradient id="bh-sand" x1="0" y1="142" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8D498"/>
+      <stop offset="1" stop-color="#D4B86A"/>
+    </linearGradient>
+    <linearGradient id="bh-trunk" x1="292" y1="68" x2="314" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9A6C38"/>
+      <stop offset="1" stop-color="#7A5020"/>
+    </linearGradient>
+    <linearGradient id="bh-blue-suitcase" x1="72" y1="138" x2="152" y2="199" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1C60E0"/>
+      <stop offset="1" stop-color="#1248C0"/>
+    </linearGradient>
+    <linearGradient id="bh-orange-suitcase" x1="170" y1="150" x2="234" y2="199" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EF8230"/>
+      <stop offset="1" stop-color="#D86018"/>
+    </linearGradient>
+    <linearGradient id="bh-hat-brim" x1="71" y1="136" x2="139" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4CC4C"/>
+      <stop offset="1" stop-color="#D89C18"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M0,0 h360 v200 h-360 Z" fill="url(#bh-sky)"/>
+
+  <path d="M298,30 a26,26 0 1,0 52,0 a26,26 0 1,0 -52,0 Z" fill="#FCD34D30"/>
+  <path d="M308,30 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 Z" fill="#FBBF24"/>
+
+  <path d="M66,36 Q58,36 57,30 Q57,24 63,24 Q63,18 71,20 Q75,16 84,18 Q90,16 92,23 Q98,21 99,28 Q100,34 94,38 Q88,41 80,39 Q72,41 66,36Z" fill="#FFFFFFEA"/>
+  <path d="M216,26 Q210,26 210,21 Q210,16 215,16 Q216,12 223,13 Q230,11 231,17 Q235,15 237,20 Q238,25 234,28 Q229,30 224,28 Q219,30 216,26Z" fill="#FFFFFFD8"/>
+
+  <path d="M0,108 Q40,84 82,102 Q124,80 166,98 Q210,76 254,100 Q298,80 360,102 L360,120 L0,120 Z" fill="#AABCD8"/>
+
+  <path d="M0,114 L360,108 L360,152 L0,152 Z" fill="url(#bh-sea)"/>
+  <path d="M20,122 Q70,119 124,124 M180,118 Q228,115 276,120 M55,132 Q108,129 158,134" fill="none" stroke="#FFFFFF28" stroke-width="1.8"/>
+
+  <path d="M278,122 L273,79" fill="none" stroke="#8B6040" stroke-width="2"/>
+  <path d="M276,122 L270,81 L308,120 Z" fill="#FAFAFA"/>
+  <path d="M275,122 L271,98 L276,124 Z" fill="#E6F0FF"/>
+  <path d="M258,122 Q278,118 308,122 Q304,130 282,131 Q260,130 258,122 Z" fill="url(#bh-hull)"/>
+
+  <path d="M0,148 L360,142 L360,200 L0,200 Z" fill="url(#bh-sand)"/>
+  <path d="M20,158 Q80,155 140,160 M200,155 Q256,152 310,157 M60,170 Q120,167 170,172" fill="none" stroke="#B0904018" stroke-width="1"/>
+
+  <path d="M292,200 Q295,178 298,156 Q300,136 302,118 Q303,102 305,88 Q306,76 307,68 Q305,63 312,64 Q316,66 314,72 Q313,80 311,96 Q308,116 305,138 Q302,162 300,182 Q300,194 304,200 Z" fill="url(#bh-trunk)"/>
+  <path d="M308,70 Q328,64 346,78 Q334,82 322,88 Q312,84 308,70 Z" fill="#2A9E52"/>
+  <path d="M307,68 Q322,54 340,54 Q331,63 318,71 Q312,73 307,68 Z" fill="#32B060"/>
+  <path d="M306,66 Q310,48 324,38 Q320,50 313,60 Q310,64 306,66 Z" fill="#2A9E52"/>
+  <path d="M305,66 Q292,50 285,40 Q294,52 301,62 Q304,65 305,66 Z" fill="#32B060"/>
+  <path d="M304,69 Q288,64 272,68 Q284,70 298,74 Q302,74 304,69 Z" fill="#2A9E52"/>
+  <path d="M306,74 Q304,90 298,100 Q301,90 305,82 Q307,78 306,74 Z" fill="#229048"/>
+  <path d="M304,69 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0 Z" fill="#5C4020"/>
+  <path d="M300,73 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 Z" fill="#4C3418"/>
+
+  <path d="M96,138 L96,129 Q96,125 102,125 L122,125 Q128,125 128,129 L128,138" fill="none" stroke="#061A50" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M80,138 L144,138 Q152,138 152,146 L152,195 Q152,199 144,199 L80,199 Q72,199 72,195 L72,146 Q72,138 80,138 Z" fill="url(#bh-blue-suitcase)"/>
+  <path d="M72,146 Q72,138 80,138 L90,138 L90,199 L80,199 Q72,199 72,195Z" fill="#FFFFFF1A"/>
+  <path d="M72,157 L152,157 L152,168 L72,168 Z" fill="#0A3494"/>
+  <path d="M96,153 h22 v9 h-22 Z" fill="#FBBF24"/>
+  <path d="M76,199 a8,5 0 1,0 16,0 a8,5 0 1,0 -16,0 Z" fill="#1C2840"/>
+  <path d="M120,199 a8,5 0 1,0 16,0 a8,5 0 1,0 -16,0 Z" fill="#1C2840"/>
+
+  <path d="M189,150 L189,143 Q189,139 194,139 L210,139 Q215,139 215,143 L215,150" fill="none" stroke="#7A3808" stroke-width="3"/>
+  <path d="M176,150 L228,150 Q234,150 234,156 L234,195 Q234,199 228,199 L176,199 Q170,199 170,195 L170,156 Q170,150 176,150 Z" fill="url(#bh-orange-suitcase)"/>
+  <path d="M170,164 L234,164 L234,173 L170,173 Z" fill="#C05010"/>
+  <path d="M190,160 h18 v8 h-18 Z" fill="#FBBF24"/>
+  <path d="M174,199 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0 Z" fill="#2C1808"/>
+  <path d="M214,199 a7,4 0 1,0 14,0 a7,4 0 1,0 -14,0 Z" fill="#2C1808"/>
+
+  <path d="M71,140 a34,8 0 1,0 68,0 a34,8 0 1,0 -68,0 Z" fill="url(#bh-hat-brim)"/>
+  <path d="M80,140 Q84,122 105,116 Q126,122 129,140 Q117,134 105,132 Q92,134 80,140 Z" fill="#F0C038"/>
+  <path d="M81,140 Q105,137 128,140 Q117,143 105,144 Q92,143 81,140 Z" fill="#1A3A8C"/>
+</svg>

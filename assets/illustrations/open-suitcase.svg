@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260">
+  <defs>
+    <radialGradient id="os-mint" cx="130" cy="130" r="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D6F2E8"/>
+      <stop offset="1" stop-color="#C4EAD8"/>
+    </radialGradient>
+    <linearGradient id="os-lid" x1="36" y1="82" x2="224" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F49040"/>
+      <stop offset="1" stop-color="#E07020"/>
+    </linearGradient>
+    <linearGradient id="os-brim" x1="162" y1="112" x2="222" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F4D06C"/>
+      <stop offset="1" stop-color="#D8A030"/>
+    </linearGradient>
+    <linearGradient id="os-strip" x1="36" y1="136" x2="224" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D86018"/>
+      <stop offset="1" stop-color="#C04E08"/>
+    </linearGradient>
+    <linearGradient id="os-interior" x1="36" y1="148" x2="224" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FEF8F0"/>
+      <stop offset="1" stop-color="#FDE4C8"/>
+    </linearGradient>
+    <linearGradient id="os-shirt" x1="38" y1="156" x2="118" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F09050"/>
+      <stop offset="1" stop-color="#D87030"/>
+    </linearGradient>
+    <linearGradient id="os-shorts" x1="116" y1="158" x2="204" y2="222" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3888E4"/>
+      <stop offset="1" stop-color="#1C60C0"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M18,130 a112,112 0 1,0 224,0 a112,112 0 1,0 -224,0 Z" fill="url(#os-mint)"/>
+  <path d="M38,130 a92,92 0 1,0 184,0 a92,92 0 1,0 -184,0 Z" fill="#FFFFFF24"/>
+
+  <path d="M20,240 C10,218 4,205 17,196 C29,202 35,216 20,240 Z" fill="#2AB870"/>
+  <path d="M34,246 C17,222 10,207 23,198 C37,204 41,220 34,246 Z" fill="#38CC7E"/>
+  <path d="M10,248 C4,232 3,218 13,212 C23,216 25,228 10,248 Z" fill="#1E9A58"/>
+
+  <path d="M240,240 C250,218 256,205 243,196 C231,202 225,216 240,240 Z" fill="#2AB870"/>
+  <path d="M226,246 C243,222 250,207 237,198 C223,204 219,220 226,246 Z" fill="#38CC7E"/>
+  <path d="M250,248 C256,232 257,218 247,212 C237,216 235,228 250,248 Z" fill="#1E9A58"/>
+
+  <path d="M48,226 a82,7 0 1,0 164,0 a82,7 0 1,0 -164,0 Z" fill="#0000001A"/>
+
+  <path d="M100,82 L100,70 Q100,63 111,63 L149,63 Q160,63 160,70 L160,82" fill="none" stroke="#883C10" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <path d="M42,82 L218,82 Q224,82 224,88 L224,136 Q224,141 218,136 L42,136 Q36,136 36,130 L36,88 Q36,82 42,82 Z" fill="url(#os-lid)"/>
+  <path d="M46,86 L214,86 Q218,86 218,90 L218,134 Q218,137 214,134 L46,134 Q42,134 42,130 L42,90 Q42,86 46,86 Z" fill="#FEF0E0"/>
+  <path d="M46,100 L214,100 M46,113 L214,113 M46,126 L214,126" fill="none" stroke="#C0782828" stroke-width="1"/>
+
+  <path d="M162,116 a30,8 0 1,0 60,0 a30,8 0 1,0 -60,0 Z" fill="url(#os-brim)"/>
+  <path d="M169,116 Q172,98 192,92 Q212,98 215,116 Q202,109 192,108 Q181,109 169,116 Z" fill="#F2C848"/>
+  <path d="M170,116 Q192,113 214,116 Q203,119 192,120 Q180,119 170,116 Z" fill="#1A4A8C"/>
+
+  <path d="M36,136 L224,136 L224,148 L36,148 Z" fill="url(#os-strip)"/>
+  <path d="M62,132 h26 v16 h-26 Z" fill="#FBBF24"/>
+  <path d="M66,135 h18 v7 h-18 Z" fill="#D49A10"/>
+  <path d="M172,132 h26 v16 h-26 Z" fill="#FBBF24"/>
+  <path d="M176,135 h18 v7 h-18 Z" fill="#D49A10"/>
+
+  <path d="M42,148 L218,148 Q224,148 224,154 L224,218 Q224,224 218,224 L42,224 Q36,224 36,218 L36,154 Q36,148 42,148 Z" fill="url(#os-interior)"/>
+  <path d="M42,148 L218,148 Q224,148 224,154 L224,218 Q224,224 218,224 L42,224 Q36,224 36,218 L36,154 Q36,148 42,148 Z" fill="none" stroke="#E06820" stroke-width="2.5"/>
+
+  <path d="M44,156 L112,156 Q118,156 118,162 L118,218 Q118,222 112,222 L44,222 Q38,222 38,218 L38,162 Q38,156 44,156 Z" fill="url(#os-shirt)"/>
+  <path d="M38,176 L118,176 L118,185 L38,185 Z" fill="#B85820"/>
+  <path d="M60,156 Q78,166 96,156 Q88,170 78,174 Q68,170 60,156 Z" fill="#D07838"/>
+
+  <path d="M122,158 L198,158 Q204,158 204,164 L204,218 Q204,222 198,222 L122,222 Q116,222 116,218 L116,164 Q116,158 122,158 Z" fill="url(#os-shorts)"/>
+  <path d="M116,178 L204,178 L204,186 L116,186 Z" fill="#1050A8"/>
+  <path d="M136,158 L136,222 M160,158 L160,222" fill="none" stroke="#4C90D0" stroke-width="1"/>
+
+  <path d="M210,172 L222,172 Q226,172 226,176 L226,218 Q226,222 222,222 L210,222 Q206,222 206,218 L206,176 Q206,172 210,172 Z" fill="#0EA875"/>
+  <path d="M206,166 h20 v7 h-20 Z" fill="#068A60"/>
+  <path d="M209,160 h14 v7 h-14 Z" fill="#0A9A6C"/>
+  <path d="M206,184 h20 v9 h-20 Z" fill="#FFFFFF28"/>
+
+  <path d="M54,224 a12,7 0 1,0 24,0 a12,7 0 1,0 -24,0 Z" fill="#2A2A2A"/>
+  <path d="M182,224 a12,7 0 1,0 24,0 a12,7 0 1,0 -24,0 Z" fill="#2A2A2A"/>
+  <path d="M64,224 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" fill="#5A5A5A"/>
+  <path d="M192,224 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 Z" fill="#5A5A5A"/>
+</svg>

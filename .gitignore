@@ -1,0 +1,6 @@
+# Raw design source files — not needed for the deployed site
+WhatToPack_Design/
+
+# OS cruft
+.DS_Store
+Thumbs.db
